@@ -1,5 +1,4 @@
-# Uniminuto 2026 -  Música Colombiana API
-## Profesor: José Sánchez
+# Música Colombiana API
 
 API REST con **FastAPI** y **SQLite** sobre **50 artistas colombianos** de **vallenato**, **reguetón** y
 **música popular** (el despecho de Jhonny Rivera, Darío Gómez o Jessi Uribe),

@@ -1,0 +1,15 @@
+# Blueprint de Render para la API de música colombiana (FastAPI)
+services:
+  - type: web
+    name: musica-colombiana-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /docs
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      # Dirección del sitio que consumirá la API (por ejemplo, el de Vercel). Separe varias con comas.
+      - key: MUSICA_CORS
+        sync: false

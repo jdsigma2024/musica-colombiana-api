@@ -4,4 +4,4 @@ __pycache__/
 venv/
 .venv/
 musica.db
-imagenes/
+/imagenes/

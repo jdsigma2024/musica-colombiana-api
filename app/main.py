@@ -24,7 +24,6 @@ e **imágenes**, construida con **arquitectura hexagonal** (puertos y adaptadore
 - Si un artista no tiene imagen, `GET /artistas/{id}/imagen` devuelve un avatar con sus iniciales.
 
 Proyecto académico · UNIMINUTO.
-Profesor: José Danilo Sánchez T.
 """
 
 # Orígenes (sitios web) que pueden consultar la API desde el navegador.
